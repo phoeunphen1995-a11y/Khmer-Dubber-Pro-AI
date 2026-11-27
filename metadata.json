@@ -1,0 +1,6 @@
+{
+  "name": "Khmer AI Video Translator Pro",
+  "description": "កម្មវិធីបកប្រែវីដេអូជាភាសាខ្មែរដោយប្រើ AI ដែលគាំទ្រការបង្ហោះវីដេអូច្រើន អក្សររត់ខ្មែរ និងសំឡេង AI ប្រុស/ស្រី។",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

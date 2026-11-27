@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Khmer AI Video Translator Pro</string>
+    <string name="nav_upload">បង្ហោះវីដេអូ</string>
+    <string name="nav_queue">ជួរដំណើរការ</string>
+    <string name="nav_history">ប្រវត្តិ</string>
+    <string name="nav_downloads">ទាញយក</string>
+    <string name="nav_settings">ការកំណត់</string>
+</resources>
