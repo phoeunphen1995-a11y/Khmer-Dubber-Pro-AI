@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "46040883634",
+    "project_id": "khmer-video-ai-cb7fd",
+    "storage_bucket": "khmer-video-ai-cb7fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46040883634:android:7b0fcf46daaf781b5a04ab",
+        "android_client_info": {
+          "package_name": "com.aistudio.khmertranslator.qxmwpz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB31Wf__tJumoKGmjfa3f6uN6ySV_jmKMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
