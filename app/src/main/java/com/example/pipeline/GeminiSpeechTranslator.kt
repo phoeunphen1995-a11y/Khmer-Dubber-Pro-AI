@@ -48,7 +48,7 @@ class GeminiSpeechTranslator {
 
     private val model by lazy {
         Firebase.ai.generativeModel(
-            modelName = "gemini-2.5-flash",
+            modelName = "gemini-3.8-flash",
             generationConfig = generationConfig {
                 responseMimeType = "application/json"
                 responseSchema = translationSchema
