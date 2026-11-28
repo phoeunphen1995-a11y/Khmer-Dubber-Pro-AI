@@ -48,7 +48,7 @@ class GeminiSpeechTranslator {
 
     private val model by lazy {
         Firebase.ai.generativeModel(
-            modelName = "gemini-3.8-flash",
+            modelName = "gemini-2.5-flash",
             generationConfig = generationConfig {
                 responseMimeType = "application/json"
                 responseSchema = translationSchema
@@ -83,7 +83,7 @@ class GeminiSpeechTranslator {
             """.trimIndent()
 
             val parsed = try {
-                val response = withTimeout(60_000L) {
+                val response = withTimeout(300_000L) {
                     model.generateContent(
                         content {
                             inlineData(audioBytes, chunk.mimeType)
@@ -98,7 +98,7 @@ class GeminiSpeechTranslator {
             } catch (e: TimeoutCancellationException) {
                 Log.e(TAG, "Gemini chunk ${index + 1} timed out", e)
                 throw IllegalStateException(
-                    "ការវិភាគ និងបកប្រែផ្នែកទី ${index + 1}/${chunks.size} បានផុតកំណត់ពេល (60 វិនាទី)។ សូមព្យាយាមម្តងទៀត។",
+                    "ការវិភាគ និងបកប្រែផ្នែកទី ${index + 1}/${chunks.size} បានផុតកំណត់ពេល (5 នាទី)។ សូមព្យាយាមម្តងទៀត។",
                     e
                 )
             } catch (e: CancellationException) {
